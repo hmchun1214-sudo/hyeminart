@@ -355,9 +355,9 @@ const PROJECTS=[
  P({id:"202511_Ballista",title:"Ballista",date:"2025-11",cat:"PERSONAL",video:"w9qQhryEJyo",cover:"1.jpg",
     desc:"공성 병기 발리스타. 실제 공성 병기의 구동 구조 자료를 참고해 형태를 잡고, 거친 목재와 단조 철물의 대비에 전투의 흔적을 더해 무게감을 표현했습니다.",
     imgs:seq(1,6)}),
- P({id:"202510_Door",title:"Door",date:"2025-10",cat:"PERSONAL",cover:"1.jpg",
+ P({id:"202610_Door",title:"Door",date:"2025-10",cat:"PERSONAL",cover:"01.jpg",
     desc:"문 에셋. 오래된 문의 실물 레퍼런스를 참고해 목재와 금속 장식의 질감을 관찰하고, 손잡이와 경첩 같은 작은 디테일까지 손본 프롭입니다.",
-    imgs:seq(1,8)}),
+    imgs:["01.jpg"].concat(seq(2,13))}),
  P({id:"202506_Typewriter",title:"Typewriter",date:"2025-06",cat:"PERSONAL",video:"6bBYDblXAB8",cover:"1.jpg",
     desc:"빈티지 타자기 프롭. 실제 타자기 자료를 조사해 부품 구조를 파악하고, 금속의 마모와 각인된 글자, 미세한 먼지까지 살려 사실적으로 완성했습니다.",
     imgs:seq(1,10)}),
@@ -383,7 +383,7 @@ const BASELINE={"202607_Tent":6,"2026_Ruins":3,"202605_Rock":9,"202602_Prop":142
 const FEATURED_ID="202607_Tent";
 
 /* ---------- helpers ---------- */
-const enc=p=>/^(https?:)?\/\//.test(p)?p:p.split('/').map(encodeURIComponent).join('/')+'?v=20261123a';
+const enc=p=>/^(https?:)?\/\//.test(p)?p:p.split('/').map(encodeURIComponent).join('/')+'?v=20261204a';
 /* live view counts — free counter API (no signup) */
 const VIEW_API='https://abacus.jasoncameron.dev', VIEW_NS='hyeminart-hmchun1214';
 let LIVE={};
